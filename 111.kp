@@ -1,0 +1,48 @@
+{
+    "products": [
+        {
+            "name": "йцуйцуйцу",
+            "quantity": 1,
+            "price": 31231.0,
+            "markup": 0
+        },
+        {
+            "name": "йцуйцуйцу",
+            "quantity": 1,
+            "price": 231.0,
+            "markup": 0
+        },
+        {
+            "name": "4343",
+            "quantity": 1,
+            "price": 343.0,
+            "markup": 0
+        },
+        {
+            "name": "314",
+            "quantity": 1,
+            "price": 0.0,
+            "markup": 0
+        },
+        {
+            "name": "33",
+            "quantity": 1,
+            "price": 3.0,
+            "markup": 0
+        },
+        {
+            "name": "555",
+            "quantity": 1,
+            "price": 555.0,
+            "markup": 0
+        },
+        {
+            "name": "123",
+            "quantity": 1,
+            "price": 123.0,
+            "markup": 0
+        }
+    ],
+    "price_type": "average",
+    "difference": 25.0
+}
